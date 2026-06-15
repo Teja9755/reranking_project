@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "validators": {
+    "guardrails/regex_match": {
+      "import_path": "guardrails_grhub_regex_match",
+      "exports": [
+        "RegexMatch"
+      ],
+      "installed_at": "2026-06-09T07:00:06.533777+00:00",
+      "package_name": "guardrails-grhub-regex-match"
+    },
+    "guardrails/guardrails_pii": {
+      "import_path": "guardrails_grhub_guardrails_pii",
+      "exports": [
+        "GuardrailsPII"
+      ],
+      "installed_at": "2026-06-09T07:03:36.517743+00:00",
+      "package_name": "guardrails-grhub-guardrails-pii"
+    }
+  }
+}
